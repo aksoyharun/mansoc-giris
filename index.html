@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>mansoc</title>
+</head>
+<body>
+<p id="note">mansoc paneline dönülüyor…</p>
+<noscript>Devam etmek için JavaScript gerekli.</noscript>
+<!-- Facebook girişinin HTTPS dönüş adresi. Gelen kodu yalnız bu Mac'teki panele iletir;
+     hedef sabittir, sayfa hiçbir şey saklamaz. Kod, uygulama gizli anahtarı olmadan işe yaramaz. -->
+<script>
+  location.replace("http://localhost:8765/connect/meta/callback" + location.search);
+</script>
+</body>
+</html>
